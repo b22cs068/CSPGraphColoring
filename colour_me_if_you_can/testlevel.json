@@ -1,0 +1,1 @@
+{"graph": {"nodes": ["A", "B", "C", "D", "E", "F", "G"], "edges": [["A", "B"], ["A", "C"], ["B", "D"], ["B", "E"], ["C", "F"], ["C", "G"]]}, "pre_colored": {"A": "Blue"}, "colors": ["Red", "Green", "Blue"], "start_node": "B", "visibility_radius": 1}
